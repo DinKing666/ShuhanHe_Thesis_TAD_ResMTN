@@ -1,28 +1,2 @@
 # ShuhanHe_Thesis_TAD_ResMTN
-Code for thesis-Research on Precipitation Prediction Based on Adaptive Differential Polynomial Networks
-TAD-ResMTN: Short-Term Precipitation Prediction Model
-This repository contains the full MATLAB implementation for the undergraduate thesis:
-Research on Precipitation Prediction Based on Adaptive Differential Polynomial Networks
-Project Overview
-This project implements the Temporal Adaptive Differential Residual Multidimensional Taylor Network (TAD-ResMTN) for 0–12 hour short-term precipitation forecasting, which is designed for small and medium-sized watersheds. It also includes the original Residual Multidimensional Taylor Network (ResMTN) as the baseline model for comparison.
-File Structure
-TAD_ResMTN_Train.m: Main training script for the proposed TAD-ResMTN model
-(Includes data loading, sample construction, model training, validation, and early stopping)
-TADResMTN_Analysis.m: Post-training analysis script
-(Loads trained model, evaluates test set performance, calculates metrics, and visualizes results)
-ResMTN.m: Baseline ResMTN model for performance comparison
-Activate.m: Activation function for ResMTN
-Activate_grad.m: Gradient of activation functions
-Gradient_renewal.m: Optimizer and gradient update functions
-Initialization.m: Weight initialization methods
-Normalization.m: Data normalization functions
-Taylor_expan.m: Taylor polynomial expansion module (core of ResMTN)
-Core Modules of TAD-ResMTN
-Temporal Differential Unit (TDU): Extracts 1st-/2nd-order temporal difference features
-Adaptive Gating Mechanism: Dynamically weights key time steps
-Taylor Polynomial Network (MTN): Captures nonlinear feature interactions
-Residual Fusion Module: Fuses deep and shallow features stably
-Environment Requirements
-MATLAB R2020b or later
-Statistics and Machine Learning Toolbox
-GPU acceleration (optional, for faster training)
+This repository stores the complete MATLAB code for the undergraduate thesis Research on Precipitation Prediction Based on Adaptive Differential Polynomial Networks, including the core innovative model TAD-ResMTN (Temporal Adaptive Differential Residual Multidimensional Taylor Network) for short-term precipitation forecasting in small and medium-sized watersheds and the baseline ResMTN model for comparative experiments; the project files consist of TAD_ResMTN_Train.m (model training), TADResMTN_Analysis.m (result analysis), ResMTN.m, Activate.m, Activate_grad.m, Gradient_renewal.m, Initialization.m, Normalization.m, Taylor_expan.m, and the preprocessed meteorological dataset cleaned_opt_data_multi_station.mat, supporting the Temporal Differential Unit, Adaptive Gating Mechanism, Taylor Polynomial Network and Residual Fusion Module, the required operating environment is MATLAB R2020b or later with the Statistics and Machine Learning Toolbox (GPU acceleration is optional), users can run TAD_ResMTN_Train.m for model training and then execute TADResMTN_Analysis.m for performance evaluation, the thesis author is Shuhan He, supervised by Prof. Ying Yan, affiliated to Reading Academy, Nanjing University of Information Science and Technology and University of Reading.
